@@ -1,64 +1,69 @@
 {
-  "guncellenme_utc": "2026-12-28 18:33 UTC",
-  "kaynak_guncellenme": "2026-12-28 17:38 UTC",
+  "guncellenme_utc": "2026-12-28 21:28 UTC",
+  "kaynak_guncellenme": "2026-12-28 21:12 UTC",
   "model": "gemini-3.5-flash-lite",
-  "genel_ozet": "Teknik analiz sinyalleri, piyasada hem yükseliş trendini destekleyen güçlü hacimli hareketlerin hem de düşüş baskısı altında olan zayıf varlıkların bir arada bulunduğunu göstermektedir. Kısa ve orta vadeli değerlendirmelerde, belirlenen stop-loss seviyelerine sadık kalınması ve hacim değişimlerinin yakından izlenmesi önem arz etmektedir. Sunulan veriler bilgilendirme amaçlı olup kesin getiri vaadi veya yatırım tavsiyesi niteliği taşımaz.",
+  "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
   "yorumlar": [
     {
-      "sembol": "ISGYO",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü yüksek hacim artışı ve ortalamaların pozitif kesişimidir; temel riski ise RSI'ın aşırı alım bölgesine (69.6) yaklaşmış olmasıdır."
-    },
-    {
-      "sembol": "BRSAN",
-      "piyasa": "BIST",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü sağlıklı momentum ve orta vadeli yükseliş trendidir; temel riski ise düşük işlem hacmiyle hareket etmesidir."
-    },
-    {
-      "sembol": "CWENE",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü belirgin hacim desteği ve pozitif MACD görünümüdür; temel riski kısa vadeli dalgalanmalara karşı hassasiyetidir."
-    },
-    {
-      "sembol": "LIN",
-      "piyasa": "ABD",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü istikrarlı orta vadeli momentum ve trend yapısıdır; temel riski ise oldukça düşük hacimle işlem görmesidir."
-    },
-    {
-      "sembol": "AAPL",
-      "piyasa": "ABD",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü ortalama yukarı kesişimleri ve dengeli RSI seviyesidir; temel riski düşük hacim nedeniyle ivme kaybı yaşama ihtimalidir."
-    },
-    {
-      "sembol": "MIATK",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (SAT)",
-      "yorum": "Güçlü yönü satış baskısının net bir şekilde takip edilebilmesidir; temel riski ise yüksek satış hacmiyle düşüş trendinin derinleşme potansiyelidir."
-    },
-    {
-      "sembol": "BRSAN",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü kısa vadeli pozitif momentumudur; temel riski ise görece düşük hacim ve dar bant hareketidir."
-    },
-    {
-      "sembol": "CIMSA",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (SAT)",
-      "yorum": "Güçlü yönü aşırı satım bölgesindeki RSI (24.0) ile olası tepki alımı ihtimalidir; temel riski ise yüksek hacimli satış baskısının devam etmesidir."
+      "genel_ozet": "Teknik göstergeler genel olarak yükseliş eğilimi ve pozitif momentum gösteren varlıkların ağırlıkta olduğunu ortaya koymaktadır. Ancak aşırı alım sınırına yaklaşan RSI değerleri ve bazı varlıklardaki düşük hacimler kısa vadeli riskleri artırmaktadır. Yatırım kararlarında stop-seviyelerine dikkat edilmelidir.",
+      "yorumlar": [
+        {
+          "sembol": "ISGYO",
+          "piyasa": "BIST",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü belirgin hacim artışı ve MACD kesişimi; temel riski ise 69.6 ile aşırı alım bölgesine yaklaşan RSI seviyesidir."
+        },
+        {
+          "sembol": "AMD",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü sağlıklı RSI momentumu ve trend uyumu; temel riski ise ortalamanın hemen üzerindeki sınırlı hacim artışıdır."
+        },
+        {
+          "sembol": "AAPL",
+          "piyasa": "ABD",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü orta vadeli olumlu hareketli ortalama kesişimi; temel riski ise ortalamanın altında kalan zayıf hacimdir."
+        },
+        {
+          "sembol": "CWENE",
+          "piyasa": "BIST",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü destekleyici hacim artışı ve dengeli RSI; temel riski ise olası piyasa dalgalanmalarına karşı yakın stop mesafesidir."
+        },
+        {
+          "sembol": "XRPUSDT",
+          "piyasa": "Kripto",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (SAT)",
+          "yorum": "Güçlü yönü düşüş trendini doğrulayan negatif MACD ve ortalama altı hacim; temel riski ise düşük RSI ile aşırı satım bölgesine yaklaşmış olmasıdır."
+        },
+        {
+          "sembol": "LIN",
+          "piyasa": "ABD",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü pozitif momentum ve trend devamlılığı; temel riski ise düşük işlem hacmi nedeniyle hareketlerin teyit edilmesinin zorlaşmasıdır."
+        },
+        {
+          "sembol": "MIATK",
+          "piyasa": "BIST",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (SAT)",
+          "yorum": "Güçlü yönü yüksek satış hacmiyle desteklenen düşüş trendi; temel riski ise aşırı satım bölgesindeki RSI seviyesinden gelebilecek tepki alımlarıdır."
+        },
+        {
+          "sembol": "BRSAN",
+          "piyasa": "BIST",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü yukarı yönlü kesişim ve sağlıklı RSI; temel riski ise düşük işlem hacmi sebebiyle momentumun zayıf kalabilmesidir."
+        }
+      ]
     }
   ]
 }
