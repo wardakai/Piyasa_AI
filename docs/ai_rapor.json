@@ -1,77 +1,64 @@
 {
-  "guncellenme_utc": "2026-12-28 03:45 UTC",
-  "kaynak_guncellenme": "2026-12-28 02:44 UTC",
+  "guncellenme_utc": "2026-12-28 06:56 UTC",
+  "kaynak_guncellenme": "2026-12-28 05:56 UTC",
   "model": "gemini-3.5-flash-lite",
-  "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
+  "genel_ozet": "Analiz edilen varlıklarda teknik göstergeler genel olarak trend yönünde hareketleri desteklemektedir. Düşüş trendindeki varlıklar yüksek satış hacmiyle baskı altında kalırken, yükseliş trendindekiler sağlıklı momentum korumaktadır. Sinyaller sadece teknik verileri yansıtmakta olup yatırım tavsiyesi içermez.",
   "yorumlar": [
     {
-      "genel_ozet": "Teknik analiz sinyalleri, piyasada hem düşüş trendinde olan zayıf varlıkları hem de yukarı yönlü momentum koruyan potansiyelli enstrümanları barındırmaktadır. Hacim artışları ve trend yönü risk yönetiminde belirleyici unsur olarak öne çıkmaktadır. Yatırım tavsiyesi niteliği taşımamaktadır.",
-      "yorumlar": [
-        {
-          "sembol": "SASA",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "GÜÇLÜ SAT (8/10)",
-          "guclu_yon": "Yüksek hacimli satış baskısı ve aşağı yönlü hareketli ortalama kesişimi düşüş momentumunu destekliyor.",
-          "temel_risk": "Aşırı satım bölgesine yaklaşılması durumunda ani tepki alımları yaşanabilir."
-        },
-        {
-          "sembol": "DKNG",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "guclu_yon": "Sağlıklı RSI seviyesi ve pozitif hareketli ortalama dizilimi yükseliş trendini teyit ediyor.",
-          "temel_risk": "Hacmin ortalamaya yakın seyretmesi, yukarı hareketin güç kaybetmesine yol açabilir."
-        },
-        {
-          "sembol": "ABBV",
-          "piyasa": "ABD",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "guclu_yon": "Orta vadeli yükseliş trendi ve MACD al sinyali ile istikrarlı bir momentum sergiliyor.",
-          "temel_risk": "İşlem hacminin düşük kalması, trendin kalıcılığını zayıflatabilir."
-        },
-        {
-          "sembol": "TKFEN",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (SAT) (7/10)",
-          "guclu_yon": "Düşüş trendindeki hareketli ortalama yapısı ve MACD sat sinyali baskının devam ettiğini gösteriyor.",
-          "temel_risk": "Düşük işlem hacmi, olası tepki alımlarında hareketin hızla yön değiştirmesine neden olabilir."
-        },
-        {
-          "sembol": "MARA",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "guclu_yon": "Pozitif MACD görünümü ve elverişli RSI momentumu alım yönlü iştahı artırıyor.",
-          "temel_risk": "Hacim desteğinin sınırlı kalması, kırılımların sahte çıkma riskini artırır."
-        },
-        {
-          "sembol": "VESBE",
-          "piyasa": "BIST",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (SAT) (7/10)",
-          "guclu_yon": "Yüksek hacimli satışlar ve negatif MACD, düşüş baskısının güçlü olduğunu gösteriyor.",
-          "temel_risk": "RSI'ın düşük seviyelerde olması potansiyel bir dip arayışı ve sert tepki ihtimalini barındırır."
-        },
-        {
-          "sembol": "ISMEN",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "guclu_yon": "Dengeli RSI seviyesi ve pozitif trend yapısı yukarı yönlü hareketi destekliyor.",
-          "temel_risk": "Hacmin yetersiz kalması, hedef seviyelere ulaşmada yavaşlamaya yol açabilir."
-        },
-        {
-          "sembol": "MRK",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "guclu_yon": "Hareketli ortalama yukarı kesişimi ve güçlü momentum alım yönlü potansiyel sunuyor.",
-          "temel_risk": "Düşük hacim koşulları, kısa vadeli dalgalanmalara karşı hassasiyeti artırabilir."
-        }
-      ]
+      "sembol": "SASA",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "GÜÇLÜ SAT",
+      "yorum": "Güçlü yönü yüksek satış hacmi ve net düşüş trendidir; temel riski ise aşırı satım bölgesine yaklaşan RSI ile olası kısa vadeli tepki alımlarıdır."
+    },
+    {
+      "sembol": "SOXLBUSDT",
+      "piyasa": "Kripto",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (SAT)",
+      "yorum": "Güçlü yönü düşüş momentumunun teyit edilmesidir; temel riski RSI'ın 32 seviyesiyle aşırı satımda olması ve sert bir dip dönüşü riski barındırmasıdır."
+    },
+    {
+      "sembol": "DKNG",
+      "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü yükseliş trendi ve sağlıklı RSI momentumudur; temel riski ise hacmin zayıf kalması nedeniyle trendin gücünü yitirme ihtimalidir."
+    },
+    {
+      "sembol": "ABBV",
+      "piyasa": "ABD",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü pozitif EMA dizilimi ve MACD kesişimidir; temel riski düşük işlem hacminin yukarı yönlü hareketleri yavaşlatabilmesidir."
+    },
+    {
+      "sembol": "TKFEN",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (SAT)",
+      "yorum": "Güçlü yönü düşüş trendi baskısıdır; temel riski ise hacmin düşük olması nedeniyle yatay veya tepki odaklı dalgalanmalara açık olmasıdır."
+    },
+    {
+      "sembol": "MARA",
+      "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü ortalama kesişimleri ve dengeli momentumudur; temel riski hacim desteğinin sınırlı kalması durumunda sahte kırılım ihtimalidir."
+    },
+    {
+      "sembol": "VESBE",
+      "piyasa": "BIST",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (SAT)",
+      "yorum": "Güçlü yönü yüksek satış hacmi ile desteklenen düşüş baskısıdır; temel riski RSI'ın aşırı satıma yakın seyretmesiyle ani tepki olasılığıdır."
+    },
+    {
+      "sembol": "ISMEN",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü pozitif trend yapısı ve sağlıklı RSI değeridir; temel riski ise düşük işlem hacmi nedeniyle momentumun zayıf kalabilmesidir."
     }
   ]
 }
