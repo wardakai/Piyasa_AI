@@ -86,6 +86,8 @@ def ntfy_gonder(ozet: str, yorumlar: list[dict[str, Any]]) -> None:
 def main() -> None:
     veri = sinyal_cek()
     ai = gemini_degerlendir(veri)
+    if isinstance(ai, list):
+        ai = {"genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.", "yorumlar": ai}
     cikti = {
         "guncellenme_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "kaynak_guncellenme": veri.get("guncellenme_utc", "-"),
