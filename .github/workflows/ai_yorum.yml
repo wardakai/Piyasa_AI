@@ -28,7 +28,7 @@ jobs:
         env:
           VERI_URL: "https://wardakai.github.io/Piyasa_botu/data.json"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: "gemini-2.5-flash"
+          GEMINI_MODEL: "gemini-3.5-flash-lite"
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           AI_MAKS_SEMBOL: "8"
         run: python ai_yorumla.py
