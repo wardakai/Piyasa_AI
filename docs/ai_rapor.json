@@ -1,64 +1,69 @@
 {
-  "guncellenme_utc": "2026-12-28 09:48 UTC",
-  "kaynak_guncellenme": "2026-12-28 08:41 UTC",
+  "guncellenme_utc": "2026-12-28 12:40 UTC",
+  "kaynak_guncellenme": "2026-12-28 11:39 UTC",
   "model": "gemini-3.5-flash-lite",
-  "genel_ozet": "Teknik analiz sinyalleri, piyasalarda hareketli ortalamalar ve momentum göstergelerinin kısa vadeli yönelimler üzerinde etkili olduğunu göstermektedir. Güçlü alım sinyalleri hacim artışı ve sağlıklı momentum ile desteklenirken, sat sinyalleri düşüş trendleri ve hacimli geri çekilmelere işaret etmektedir.",
+  "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
   "yorumlar": [
     {
-      "sembol": "HEKTS",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "GÜÇLÜ AL",
-      "yorum": "Güçlü yönü: EMA20'nin EMA50 üzerinde olması ve MACD kesişimi ile yükseliş trendini destekleyen hacimli momentum. Temel riski: Belirtilen stop seviyesinin kırılması durumunda trendin zayıflama olasılığı."
-    },
-    {
-      "sembol": "TUPRS",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "GÜÇLÜ AL",
-      "yorum": "Güçlü yönü: Yüksek hacim desteği (2.52x) ile birlikte sağlıklı RSI ve pozitif MACD görünümü. Temel riski: Volatilitenin artmasıyla hedef seviyeye ulaşmadan stop loss seviyesini test etme riski."
-    },
-    {
-      "sembol": "ZOREN",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü: Ortalama kesişimleri ve pozitif MACD ile süregelen yukarı yönlü hareket. Temel riski: RSI değerinin 75.7 ile aşırı alım bölgesinde bulunması nedeniyle olası bir kâr satış baskısı."
-    },
-    {
-      "sembol": "DKNG",
-      "piyasa": "ABD",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü: Sağlıklı momentum (RSI 64.3) ve hareketli ortalama uyumuyla desteklenen yükseliş eğilimi. Temel riski: Hacmin görece zayıf kalması nedeniyle trendin gücünü korumakta zorlanabilmesi."
-    },
-    {
-      "sembol": "ODAS",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (SAT)",
-      "yorum": "Güçlü yönü: Düşüş trendini (EMA20 < EMA50) teyit eden hacimli aşağı yönlü kırılım. Temel riski: Kısa vadeli aşırı satım durumlarında görülebilecek ani tepki alımları."
-    },
-    {
-      "sembol": "AEFES",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (SAT)",
-      "yorum": "Güçlü yönü: Artan hacim (2.6x) eşliğinde MACD'in aşağı kesmesiyle belirginleşen satış baskısı. Temel riski: Fiyatın destek seviyelerine yaklaşmasıyla oluşabilecek yatay hareket riski."
-    },
-    {
-      "sembol": "PETKM",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü: Trend uyumu ve dengeli momentum (RSI 59.2) ile olumlu görünüm. Temel riski: Stop seviyesine yakın seyreden fiyatın piyasa dalgalanmalarından çabuk etkilenmesi."
-    },
-    {
-      "sembol": "ABBV",
-      "piyasa": "ABD",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü: Orta vadeli ortalama dizilimi ve MACD yukarı kesişimi ile desteklenen güvenli momentum. Temel riski: Düşük işlem hacmi (0.22x) nedeniyle hareketlerin yavaş kalabilmesi."
+      "genel_ozet": "Teknik göstergeler genel olarak yükseliş trendlerini ve sağlıklı momentumları işaret ediyor. Alım yönlü sinyallerde hareketli ortalama kesişimleri öne çıkarken, hacim zayıflıkları dikkatli olunması gereken temel risk faktörünü oluşturuyor.",
+      "yorumlar": [
+        {
+          "sembol": "BRSAN",
+          "piyasa": "BIST",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL) (7/10)",
+          "yorum": "Güçlü Yön: EMA20'nin EMA50 üzerinde olması ve MACD kesişimi yükseliş trendini destekliyor. Temel Risk: Hacmin ortalamanın altında (0.53x) kalması hareketin gücünü sınırlayabilir."
+        },
+        {
+          "sembol": "DKNG",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL) (7/10)",
+          "yorum": "Güçlü Yön: Sağlıklı RSI (64.3) ve ortalamaya yakın hacim (1.05x) momentumu destekliyor. Temel Risk: Kısa vadeli stop seviyesine yakın seyretmesi dalgalanma riskini artırıyor."
+        },
+        {
+          "sembol": "TABGD",
+          "piyasa": "BIST",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL) (7/10)",
+          "yorum": "Güçlü Yön: Yüksek hacim desteği (2.7x) ve pozitif MACD alım iştahını teyit ediyor. Temel Risk: RSI'ın aşırı alım bölgesine yaklaşması olası bir kar satışını tetikleyebilir."
+        },
+        {
+          "sembol": "ABBV",
+          "piyasa": "ABD",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL) (7/10)",
+          "yorum": "Güçlü Yön: Orta vadeli trend görünümü ve MACD yukarı kesişimi olumlu. Temel Risk: Çok düşük işlem hacmi (0.22x) likidite ve fiyatlama riski barındırıyor."
+        },
+        {
+          "sembol": "MARA",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL) (7/10)",
+          "yorum": "Güçlü Yön: Hareketli ortalama yukarı kesişimi ve momentum göstergeleri pozitif. Temel Risk: Zayıf hacim (0.72x) trendin sürekliliğini tehlikeye atabilir."
+        },
+        {
+          "sembol": "TAOUSDT",
+          "piyasa": "Kripto",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (SAT) (7/10)",
+          "yorum": "Güçlü Yön: Düşük RSI (37.0) ve negatif MACD ile aşağı yönlü baskı net şekilde hissediliyor. Temel Risk: Kısa vadede yanlış yönde pozisyon alma ihtimali ve tepki alımı riski."
+        },
+        {
+          "sembol": "MRK",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL) (7/10)",
+          "yorum": "Güçlü Yön: EMA kesişimi ve sağlıklı RSI (64.4) yukarı yönlü isteği gösteriyor. Temel Risk: Düşük hacim (0.54x) nedeniyle hareketlerin sığ kalabilmesi."
+        },
+        {
+          "sembol": "KO",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL) (7/10)",
+          "yorum": "Güçlü Yön: İstikrarlı momentum ve ortalamaya yakın hacim (0.94x) dikkat çekiyor. Temel Risk: Stop mesafesinin dar olması, olası ani hareketlerde pozisyonu riske atabilir."
+        }
+      ]
     }
   ]
 }
