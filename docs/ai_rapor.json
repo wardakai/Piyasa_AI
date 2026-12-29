@@ -1,75 +1,67 @@
 {
-  "guncellenme_utc": "2026-12-29 12:40 UTC",
-  "kaynak_guncellenme": "2026-12-29 11:39 UTC",
+  "guncellenme_utc": "2026-12-29 18:35 UTC",
+  "kaynak_guncellenme": "2026-12-29 17:37 UTC",
   "model": "gemini-3.5-flash-lite",
   "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
   "yorumlar": [
     {
-      "genel_ozet": "Teknik göstergeler piyasada seçici bir ayrışmaya işaret etmektedir. BIST ve bazı ABD hisselerinde hareketli ortalama destekli yükseliş eğilimleri görülürken, belirli kripto varlıklarda düşüş trendleri ve zayıf momentum baskısı sürmektedir.",
+      "genel_ozet": "Analiz edilen varlıklarda teknik görünüm genellikle kısa ve orta vadeli trend yönündedir. Yükseliş sinyalleri hacimle desteklenirken, bazı aşırı alım ve satım bölgelerindeki varlıklar için risk yönetimi kritik önem taşımaktadır.",
       "yorumlar": [
         {
-          "sembol": "YEOTK",
+          "sembol": "BRSAN",
+          "piyasa": "BIST",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü: Hareketli ortalama uyumu ve hacimli yükseliş. Temel riski: Belirlenen stop-loss seviyesinin kırılması durumunda trendin zayıflama ihtimali."
+        },
+        {
+          "sembol": "PGSUS",
+          "piyasa": "BIST",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü: MACD kesişimi ve sağlıklı momentum. Temel riski: Genel piyasa dalgalanmalarına duyarlılık."
+        },
+        {
+          "sembol": "KCAER",
           "piyasa": "BIST",
           "vade": "Kısa Vade",
           "etiket": "İZLE (AL)",
-          "guclu_yon": "Artan hacim ve pozitif MACD ile desteklenen yukarı yönlü trend.",
-          "temel_risk": "RSI'ın 64.7 seviyesinde aşırı alım bölgesine yaklaşması nedeniyle olası kısa vadeli kâr satışları."
+          "yorum": "Güçlü yönü: Yüksek hacimli yukarı yönlü ivme. Temel riski: RSI göstergesinin 80.2 ile aşırı alım bölgesinde olması nedeniyle olası kar satışları."
         },
         {
-          "sembol": "AMD",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL)",
-          "guclu_yon": "EMA20'nin EMA50 üzerinde olması ve MACD'nin yukarı kesişimi.",
-          "temel_risk": "Düşük hacim çarpanı ile desteklenen hareketin manipülasyona veya ani dönüşlere açık olması."
-        },
-        {
-          "sembol": "AAPL",
+          "sembol": "GLD",
           "piyasa": "ABD",
           "vade": "Orta Vade",
+          "etiket": "İZLE (SAT)",
+          "yorum": "Güçlü yönü: Düşüş trendini teyit eden negatif MACD. Temel riski: Düşük işlem hacmi nedeniyle sinyallerin yanıltıcı olabilmesi."
+        },
+        {
+          "sembol": "CCOLA",
+          "piyasa": "BIST",
+          "vade": "Kısa Vade",
           "etiket": "İZLE (AL)",
-          "guclu_yon": "Orta vadeli ortalama kesişimi ve nötr-sağlıklı RSI seviyesi.",
-          "temel_risk": "Ortalamanın altında kalan işlem hacmi (0.53x) nedeniyle trendin güç kaybetme ihtimali."
+          "yorum": "Güçlü yönü: Ortalamaların yukarı kesişimi ve artan hacim. Temel riski: Kısa vadede dar stop mesafesi nedeniyle erken tetiklenme riski."
         },
         {
           "sembol": "HYPEUSDT",
           "piyasa": "Kripto",
           "vade": "Kısa Vade",
           "etiket": "İZLE (SAT)",
-          "guclu_yon": "Yüksek hacimli (2.0x) satış baskısının düşüş trendini teyit etmesi.",
-          "temel_risk": "Aşırı satım bölgesine yaklaşan RSI ile birlikte olası sert tepki alımları."
+          "yorum": "Güçlü yönü: Yüksek satış hacmi ve negatif momentum. Temel riski: Kripto piyasasındaki ani volatilite ve hızlı tepki alımları."
         },
         {
-          "sembol": "LIN",
-          "piyasa": "ABD",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (AL)",
-          "guclu_yon": "Pozitif MACD kesişimi ve istikrarlı yükseliş ortalamaları.",
-          "temel_risk": "Zayıf hacim verisinin trendin sürekliliğini sınırlayabilmesi."
-        },
-        {
-          "sembol": "GESAN",
+          "sembol": "AKBNK",
           "piyasa": "BIST",
           "vade": "Kısa Vade",
           "etiket": "İZLE (AL)",
-          "guclu_yon": "Yüksek hacim desteği (1.6x) ve güçlü momentum göstergeleri.",
-          "temel_risk": "Stop seviyesine yakın dalgalanmalarda ani trend kırılması riski."
+          "yorum": "Güçlü yönü: Pozitif MACD ve desteklenen işlem hacmi. Temel riski: Bankacılık sektörüne yönelik makroekonomik haber akışları."
         },
         {
-          "sembol": "TAOUSDT",
-          "piyasa": "Kripto",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (SAT)",
-          "guclu_yon": "Aşağı yönlü MACD kesişimi ve baskılanan trend görünümü.",
-          "temel_risk": "Düşük hacimli hareketlerin yanıltıcı olabilmesi ve yatay piyasaya geçiş riski."
-        },
-        {
-          "sembol": "BNBUSDT",
-          "piyasa": "Kripto",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (SAT)",
-          "guclu_yon": "EMA düşüş trendi ve negatif momentumun kısa vadeli satışları desteklemesi.",
-          "temel_risk": "RSI'ın 45.7 seviyesinde kararsız kalması nedeniyle dar bantta sıkışma ihtimali."
+          "sembol": "KO",
+          "piyasa": "ABD",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü: Pozitif trend görünümü ve dengeli RSI. Temel riski: İşlem hacminin oldukça düşük kalması."
         }
       ]
     }
