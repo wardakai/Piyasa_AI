@@ -1,67 +1,67 @@
 {
-  "guncellenme_utc": "2026-12-29 07:00 UTC",
-  "kaynak_guncellenme": "2026-12-29 06:18 UTC",
+  "guncellenme_utc": "2026-12-29 09:42 UTC",
+  "kaynak_guncellenme": "2026-12-29 08:46 UTC",
   "model": "gemini-3.5-flash-lite",
   "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
   "yorumlar": [
     {
-      "genel_ozet": "Teknik analiz sinyalleri, piyasalarda hem trend takip eden alım fırsatlarını hem de zayıf görünüm sergileyen varlıklarda satış yönlü baskıları göstermektedir. Alım sinyallerinde hacim ve momentum destekleri öne çıkarken, satım sinyallerinde aşırı satım ve düşüş trendleri belirgindir.",
+      "genel_ozet": "Analiz edilen varlıkların büyük çoğunluğunda EMA kesişimleri ve MACD göstergeleri olumlu sinyaller üretmektedir. Teknik göstergeler genel olarak sağlıklı bir momentum seyrine işaret ederken, hacim yetersizliği yaşayan varlıklarda dikkatli olunmalıdır.",
       "yorumlar": [
-        {
-          "sembol": "ISGYO",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Güçlü yönü yüksek hacim (4.6x) ve ortalamaların pozitif kesişimi; temel riski RSI'ın (69.6) aşırı alım bölgesine yaklaşmış olmasıdır."
-        },
         {
           "sembol": "AMD",
           "piyasa": "ABD",
           "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Güçlü yönü sağlıklı momentum (RSI 54.7) ve MACD'nin yukarı kesişimi; temel riski hacim artışının sınırlı kalmasıdır."
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yön: EMA20'nin EMA50 üzerinde olması ve MACD'nin yukarı kesişimi yükseliş trendini destekliyor. Temel Risk: Hacim artışına rağmen stop seviyesinin altında olası ani kırılımlar riski artırabilir."
         },
         {
           "sembol": "AAPL",
           "piyasa": "ABD",
           "vade": "Orta Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Güçlü yönü orta vadeli ortalama kesişimleri ve pozitif MACD; temel riski işlem hacminin ortalamanın altında (0.53x) seyretmesidir."
-        },
-        {
-          "sembol": "CWENE",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Güçlü yönü belirgin hacim artışı (2.15x) ve dengeli momentum; temel riski kısa vadeli dalgalanmalara karşı stop seviyesine yakınlıktır."
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yön: Pozitif MACD ve dengeli RSI momentumu orta vadeli potansiyeli koruyor. Temel Risk: Ortalamanın altındaki işlem hacmi (0.53x) hareketin gücünü sınırlayabilir."
         },
         {
           "sembol": "LIN",
           "piyasa": "ABD",
           "vade": "Orta Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Güçlü yönü trend devam formasyonu ve MACD al sinyali; temel riski düşük hacim nedeniyle hareketin zayıf kalabilmesidir."
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yön: Yükseliş trendi ve sağlıklı RSI seviyesi teknik görünümü olumlu tutuyor. Temel Risk: Düşük işlem hacmi trendin devamlılığı açısından zayıflık yaratabilir."
         },
         {
-          "sembol": "MIATK",
+          "sembol": "VESTL",
           "piyasa": "BIST",
           "vade": "Kısa Vade",
-          "etiket": "İZLE (SAT) (7/10)",
-          "yorum": "Güçlü yönü yüksek satış hacmi (1.56x) ile düşüşü teyit etmesi; temel riski aşırı satım bölgesine yaklaşırken yaşanabilecek kısa süreli tepki alımlarıdır."
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yön: EMA kesişimi ve pozitif MACD kısa vadeli tepki potansiyeli sunuyor. Temel Risk: Çok düşük hacim (0.01x) likidite ve manipülasyon riskini artırır."
         },
         {
-          "sembol": "BRSAN",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Güçlü yönü MACD pozitifliği ve uygun momentum seviyesi; temel riski düşük hacimle (0.65x) desteklenen yükselişin kırılgan olabilmesidir."
+          "sembol": "RLUSDUSDT",
+          "piyasa": "Kripto",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yön: İstikrarlı fiyat yapısı ve olumlu teknik göstergeler. Temel Risk: Aşırı düşük hacim ve dar fiyat aralığı nedeniyle getiri potansiyeli sınırlıdır."
         },
         {
-          "sembol": "CIMSA",
+          "sembol": "XUSDUSDT",
+          "piyasa": "Kripto",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yön: Yüksek hacim desteği (4.98x) ve güçlü trend görünümü. Temel Risk: Sabitcoin benzeri dar bant hareketi nedeniyle teknik hedeflerin marjı çok dardır."
+        },
+        {
+          "sembol": "XUSDUSDT",
+          "piyasa": "Kripto",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yön: Güçlü hacim (3.0x) ve pozitif trend göstergeleri. Temel Risk: Sınırlı fiyat oynaklığı yüksek getiri beklentisini baskılayabilir."
+        },
+        {
+          "sembol": "EUPWR",
           "piyasa": "BIST",
           "vade": "Kısa Vade",
-          "etiket": "İZLE (SAT) (7/10)",
-          "yorum": "Güçlü yönü güçlü satış baskısı ve aşırı satım (RSI 24); temel riski aşırı satımdan dolayı ani bir tepki alımı ihtimalidir."
+          "etiket": "İZLE (SAT)",
+          "yorum": "Güçlü Yön: Hedef seviyeye doğru aşağı yönlü teknik alan bulunuyor. Temel Risk: Düşük hacim nedeniyle ani ters hareketler görülebilir."
         }
       ]
     }
