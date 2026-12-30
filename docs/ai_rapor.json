@@ -1,67 +1,67 @@
 {
-  "guncellenme_utc": "2026-12-30 00:30 UTC",
-  "kaynak_guncellenme": "2026-12-29 23:59 UTC",
+  "guncellenme_utc": "2026-12-30 03:42 UTC",
+  "kaynak_guncellenme": "2026-12-30 02:42 UTC",
   "model": "gemini-3.5-flash-lite",
   "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
   "yorumlar": [
     {
-      "genel_ozet": "Teknik göstergeler piyasada hem yükseliş trendinde olan güçlü varlıkları hem de aşağı yönlü baskı altındaki enstrümanları barındıran karışık bir görünüm sunmaktadır. Yüksek RSI seviyeleri aşırı alım riskine işaret ederken, hacim artışları trend hareketlerini desteklemektedir.",
+      "genel_ozet": "Teknik göstergeler farklı varlık sınıflarında karışık bir görünüm sunmaktadır. Kripto ve BIST tarafında trend takipçisi alım sinyalleri görülürken, bazı varlıklar aşırı alım veya düşüş trendi riskleri barındırmaktadır. Bu değerlendirmeler yatırım tavsiyesi niteliği taşımamakta olup yalnızca teknik verilerin özetidir.",
       "yorumlar": [
+        {
+          "sembol": "RLUSDUSDT",
+          "piyasa": "Kripto",
+          "vade": "Orta Vade",
+          "etiket": "GÜÇLÜ AL",
+          "yorum": "Güçlü yönü EMA kesişimi ve pozitif MACD ile desteklenen sağlıklı momentum; temel riski ise dar marjlı hedef ve stop seviyelerinin volatiliteden etkilenme olasılığıdır."
+        },
         {
           "sembol": "KCAER",
           "piyasa": "BIST",
           "vade": "Kısa Vade",
           "etiket": "İZLE (AL)",
-          "yorum": "Güçlü yönü EMA ve MACD ile teyit edilen yükseliş trendi; temel riski ise 80.2 ile aşırı alım bölgesinde bulunan yüksek RSI değeridir."
-        },
-        {
-          "sembol": "WLDUSDT",
-          "piyasa": "Kripto",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (SAT)",
-          "yorum": "Güçlü yönü artan hacimle (2.94x) desteklenen aşağı yönlü satış baskısı; temel riski ise fiyatın stop seviyesine yakın seyretmesidir."
+          "yorum": "Güçlü yönü artan hacim ve yükseliş trendi; temel riski ise RSI'ın 80.2 ile aşırı alım bölgesinde bulunması nedeniyle ani bir düzeltme ihtimalidir."
         },
         {
           "sembol": "GLD",
           "piyasa": "ABD",
           "vade": "Orta Vade",
           "etiket": "İZLE (SAT)",
-          "yorum": "Güçlü yönü belirginleşen EMA düşüş trendi ve MACD sat sinyali; temel riski ise düşük hacim nedeniyle hareketin zayıf kalabilmesidir."
+          "yorum": "Güçlü yönü düşüş trendini teyit eden EMA ve MACD yapıları; temel riski ise düşük hacim koşullarında trendin zayıf kalabilmesidir."
+        },
+        {
+          "sembol": "EDENUSDT",
+          "piyasa": "Kripto",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü pozitif trend ve sağlıklı RSI seviyesi; temel riski ise işlem hacminin ortalamanın altında (0.42x) kalmasıdır."
         },
         {
           "sembol": "CCOLA",
           "piyasa": "BIST",
           "vade": "Kısa Vade",
           "etiket": "İZLE (AL)",
-          "yorum": "Güçlü yönü 59.4 RSI ile dengeli momentum ve EMA kesişimi; temel riski ise dar marjlı stop ve hedef mesafesidir."
+          "yorum": "Güçlü yönü destekleyici hacim artışı ve olumlu teknik kesişimler; temel riski ise dar stop aralığının kısa vadeli dalgalanmalarda tetiklenme riskidir."
         },
         {
-          "sembol": "ENAUSDT",
-          "piyasa": "Kripto",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (SAT)",
-          "yorum": "Güçlü yönü negatif MACD ve EMA kesişimiyle oluşan düşüş eğilimi; temel riski ise düşük işlem hacmidir."
+          "sembol": "AKBNK",
+          "piyasa": "BIST",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü yönü dengeli momentum ve artan işlem hacmi; temel riski ise genel piyasa dalgalanmalarına karşı duyarlılığıdır."
         },
         {
-          "sembol": "LTCUSDT",
+          "sembol": "BNBUSDT",
           "piyasa": "Kripto",
           "vade": "Kısa Vade",
           "etiket": "İZLE (SAT)",
-          "yorum": "Güçlü yönü mevcut düşüş trendinin teknik göstergelerle uyumu; temel riski ise ortalamaya yakın hacimle sınırlı fiyat hareketi potansiyelidir."
+          "yorum": "Güçlü yönü yüksek satış hacmi ve negatif momentum; temel riski ise aşırı satım bölgesine yaklaşıldıkça tepki alımı gelme ihtimalidir."
         },
         {
-          "sembol": "STRKUSDT",
-          "piyasa": "Kripto",
+          "sembol": "WMT",
+          "piyasa": "ABD",
           "vade": "Orta Vade",
           "etiket": "İZLE (AL)",
-          "yorum": "Güçlü yönü 52.4 RSI ile sağlıklı momentum ve pozitif EMA dizilimi; temel riski ise düşük kalan hacim desteğidir."
-        },
-        {
-          "sembol": "ALGOUSDT",
-          "piyasa": "Kripto",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (AL)",
-          "yorum": "Güçlü yönü artan hacim (1.6x) ve güçlü yükseliş momentumu; temel riski ise RSI'ın 61.5 ile üst sınırlara yaklaşmış olmasıdır."
+          "yorum": "Güçlü yönü kararlı yükseliş trendi ve nötr-sağlıklı RSI; temel riski ise düşük hacim nedeniyle hareketin ivme kaybetme potansiyelidir."
         }
       ]
     }
