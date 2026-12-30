@@ -1,64 +1,72 @@
 {
-  "guncellenme_utc": "2026-12-30 12:34 UTC",
-  "kaynak_guncellenme": "2026-12-30 11:35 UTC",
+  "guncellenme_utc": "2026-12-30 15:38 UTC",
+  "kaynak_guncellenme": "2026-12-30 14:44 UTC",
   "model": "gemini-3.5-flash-lite",
-  "genel_ozet": "Analiz edilen varlıkların çoğunluğunda yükseliş yönlü teknik sinyaller öne çıkmaktadır. Özellikle hareketli ortalama kesişimleri ve pozitif momentum, alım yönlü takip listelerini desteklerken, hacim yetersizliği bazı varlıklar için risk unsuru oluşturmaktadır.",
+  "genel_ozet": "Teknik analiz verileri, piyasada hem güçlü yükseliş trendinde olan varlıkları hem de aşırı alım/satım bölgelerinde düzeltme sinyali veren enstrümanları barındırmaktadır. Yüksek RSI seviyelerine sahip varlıklarda kısa vadeli kar realizasyonu riski bulunurken, trend yönlü sinyaller dikkatle izlenmelidir. Bu değerlendirmeler yatırım tavsiyesi niteliği taşımamaktadır.",
   "yorumlar": [
     {
-      "sembol": "NEARUSDT",
+      "sembol": "UNIUSDT",
       "piyasa": "Kripto",
       "vade": "Orta Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü yüksek hacim artışı ve ortalama kesişimi; temel riski 69.9 ile aşırı alım bölgesine yaklaşan RSI."
+      "etiket": "GÜÇLÜ AL",
+      "guclu_yon": "Sağlıklı momentum ve pozitif EMA/MACD dizilimi.",
+      "temel_risk": "4.6 USDT stop seviyesinin kırılması durumunda trend zayıflayabilir."
     },
     {
-      "sembol": "GLD",
+      "sembol": "ABT",
       "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "guclu_yon": "Yüksek hacim desteği ve güçlü yükseliş trendi.",
+      "temel_risk": "RSI'ın 84.6 ile aşırı alım bölgesinde olması ani düzeltme riski yaratır."
+    },
+    {
+      "sembol": "PANW",
+      "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "guclu_yon": "Güçlü hacim ve pozitif trend göstergeleri.",
+      "temel_risk": "80.0 RSI seviyesi nedeniyle aşırı ısınma ve olası geri çekilme riski."
+    },
+    {
+      "sembol": "SOXLBUSDT",
+      "piyasa": "Kripto",
       "vade": "Orta Vade",
       "etiket": "İZLE (SAT)",
-      "yorum": "Güçlü yönü net düşüş trendi doğrultusundaki MACD kesişimi; temel riski düşük hacimle birlikte satış baskısının sınırlı kalabilmesi."
+      "guclu_yon": "Düşüş trendini destekleyen EMA ve MACD yapıları.",
+      "temel_risk": "Hacmin düşük olması, hareketin güvenilirliğini sınırlamaktadır."
     },
     {
-      "sembol": "SOLUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü sağlıklı RSI seviyesi ve yükseliş trendi; temel riski hacmin ortalama düzeyde kalması."
-    },
-    {
-      "sembol": "ETHUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü pozitif momentum ve ortalama desteği; temel riski düşük işlem hacmi."
-    },
-    {
-      "sembol": "ALARK",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü olumlu EMA kesişimi ve momentum; temel riski zayıf hacim göstergesi."
-    },
-    {
-      "sembol": "ADAUSDT",
+      "sembol": "NVDABUSDT",
       "piyasa": "Kripto",
       "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü kısa vadeli ortalama kesişimleri; temel riski düşük hacim ve direnç seviyelerine yakınlık."
+      "etiket": "İZLE (SAT)",
+      "guclu_yon": "Çok yüksek hacim (6.64x) ile desteklenen güçlü satış baskısı.",
+      "temel_risk": "RSI 27.3 ile aşırı satımda olduğundan, kısa vadeli sert tepki alımları gelebilir."
     },
     {
-      "sembol": "WMT",
-      "piyasa": "ABD",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü dengeli RSI ve trend devamlılığı; temel riski düşük hacim sebebiyle zayıf katılım."
-    },
-    {
-      "sembol": "NOW",
+      "sembol": "PLTR",
       "piyasa": "ABD",
       "vade": "Kısa Vade",
       "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü yüksek hacim desteği ve pozitif MACD; temel riski kısa vadede hızlı fiyatlanma ihtimali."
+      "guclu_yon": "Pozitif MACD ve ortalamaların üzerinde seyreden trend.",
+      "temel_risk": "73.4 RSI seviyesi aşırı alım bölgesindedir, momentum yavaşlayabilir."
+    },
+    {
+      "sembol": "WLDUSDT",
+      "piyasa": "Kripto",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (AL)",
+      "guclu_yon": "Sağlıklı RSI momentumu ve yeni yukarı kesişim.",
+      "temel_risk": "Hacmin ortalamanın altında (0.72x) kalması yükselişi zayıflatabilir."
+    },
+    {
+      "sembol": "AMAT",
+      "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (SAT)",
+      "guclu_yon": "EMA düşüş trendi ve negatif MACD kesişimi.",
+      "temel_risk": "Düşük işlem hacmi nedeniyle trendin sürekliliği belirsizdir."
     }
   ]
 }
