@@ -1,72 +1,69 @@
 {
-  "guncellenme_utc": "2026-12-30 15:38 UTC",
-  "kaynak_guncellenme": "2026-12-30 14:44 UTC",
+  "guncellenme_utc": "2026-12-30 21:28 UTC",
+  "kaynak_guncellenme": "2026-12-30 20:35 UTC",
   "model": "gemini-3.5-flash-lite",
-  "genel_ozet": "Teknik analiz verileri, piyasada hem güçlü yükseliş trendinde olan varlıkları hem de aşırı alım/satım bölgelerinde düzeltme sinyali veren enstrümanları barındırmaktadır. Yüksek RSI seviyelerine sahip varlıklarda kısa vadeli kar realizasyonu riski bulunurken, trend yönlü sinyaller dikkatle izlenmelidir. Bu değerlendirmeler yatırım tavsiyesi niteliği taşımamaktadır.",
+  "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
   "yorumlar": [
     {
-      "sembol": "UNIUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "GÜÇLÜ AL",
-      "guclu_yon": "Sağlıklı momentum ve pozitif EMA/MACD dizilimi.",
-      "temel_risk": "4.6 USDT stop seviyesinin kırılması durumunda trend zayıflayabilir."
-    },
-    {
-      "sembol": "ABT",
-      "piyasa": "ABD",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "guclu_yon": "Yüksek hacim desteği ve güçlü yükseliş trendi.",
-      "temel_risk": "RSI'ın 84.6 ile aşırı alım bölgesinde olması ani düzeltme riski yaratır."
-    },
-    {
-      "sembol": "PANW",
-      "piyasa": "ABD",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "guclu_yon": "Güçlü hacim ve pozitif trend göstergeleri.",
-      "temel_risk": "80.0 RSI seviyesi nedeniyle aşırı ısınma ve olası geri çekilme riski."
-    },
-    {
-      "sembol": "SOXLBUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (SAT)",
-      "guclu_yon": "Düşüş trendini destekleyen EMA ve MACD yapıları.",
-      "temel_risk": "Hacmin düşük olması, hareketin güvenilirliğini sınırlamaktadır."
-    },
-    {
-      "sembol": "NVDABUSDT",
-      "piyasa": "Kripto",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (SAT)",
-      "guclu_yon": "Çok yüksek hacim (6.64x) ile desteklenen güçlü satış baskısı.",
-      "temel_risk": "RSI 27.3 ile aşırı satımda olduğundan, kısa vadeli sert tepki alımları gelebilir."
-    },
-    {
-      "sembol": "PLTR",
-      "piyasa": "ABD",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL)",
-      "guclu_yon": "Pozitif MACD ve ortalamaların üzerinde seyreden trend.",
-      "temel_risk": "73.4 RSI seviyesi aşırı alım bölgesindedir, momentum yavaşlayabilir."
-    },
-    {
-      "sembol": "WLDUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL)",
-      "guclu_yon": "Sağlıklı RSI momentumu ve yeni yukarı kesişim.",
-      "temel_risk": "Hacmin ortalamanın altında (0.72x) kalması yükselişi zayıflatabilir."
-    },
-    {
-      "sembol": "AMAT",
-      "piyasa": "ABD",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (SAT)",
-      "guclu_yon": "EMA düşüş trendi ve negatif MACD kesişimi.",
-      "temel_risk": "Düşük işlem hacmi nedeniyle trendin sürekliliği belirsizdir."
+      "genel_ozet": "Teknik analiz sinyalleri, piyasalarda kısa vadeli trendlerin ve momentum göstergelerinin karışık bir seyir izlediğini göstermektedir. Alım sinyallerinde hacim desteği ve EMA kesişimleri öne çıkarken, satım sinyallerinde zayıf hacim ve negatif MACD eğilimleri dikkat çekmektedir.",
+      "yorumlar": [
+        {
+          "sembol": "MU",
+          "piyasa": "ABD",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (SAT)",
+          "yorum": "Güçlü Yönü: Düşüş trendini doğrulayan EMA ve MACD sat sinyalleri bulunuyor. Temel Riske: Düşük işlem hacmi nedeniyle trendin güvenirliği zayıf kalabilir."
+        },
+        {
+          "sembol": "AKSEN",
+          "piyasa": "BIST",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yönü: Ortalamaların üzerinde seyreden 1.14x hacim, yukarı yönlü hareketi destekliyor. Temel Riske: RSI değerinin 64.2 seviyesinde olması aşırı alım bölgesine yaklaşındığını gösteriyor."
+        },
+        {
+          "sembol": "PLTR",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yönü: Pozitif EMA kesişimi ve sağlıklı momentum korunuyor. Temel Riske: Oldukça düşük işlem hacmi (0.15x) hareketin kalıcılığını sorgulatıyor."
+        },
+        {
+          "sembol": "TRXUSDT",
+          "piyasa": "Kripto",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yönü: Trend göstergeleri kısa vadede alım yönlü sinyal üretiyor. Temel Riske: Zayıf hacim (0.5x) olası bir sahte kırılma riskini artırıyor."
+        },
+        {
+          "sembol": "QCOM",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (SAT)",
+          "yorum": "Güçlü Yönü: Negatif MACD ve aşağı yönlü EMA kesişimi momentum kaybını net yansıtıyor. Temel Riske: Çok düşük işlem hacmi, satıcıların henüz tam olarak kontrole sahip olmadığını gösterebilir."
+        },
+        {
+          "sembol": "GOOGL",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (SAT)",
+          "yorum": "Güçlü Yönü: 38.3 RSI seviyesi aşırı satıma yaklaşarak kısa vadeli momentumun zayıflığını doğruluyor. Temel Riske: İhmal edilebilir düzeydeki işlem hacmi nedeniyle düşüşün devamı teyit gerektirir."
+        },
+        {
+          "sembol": "ADAUSDT",
+          "piyasa": "Kripto",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (SAT)",
+          "yorum": "Güçlü Yönü: Hareketli ortalama kesişimleri kısa vadeli düşüşü destekliyor. Temel Riske: Hacmin görece orta düzeyde kalması ani tepki alımlarına karşı temkinli olunmasını gerektirir."
+        },
+        {
+          "sembol": "BUCIM",
+          "piyasa": "BIST",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL)",
+          "yorum": "Güçlü Yönü: 1.77x gibi yüksek bir hacim ve pozitif MACD, alım iştahını güçlü şekilde destekliyor. Temel Riske: Hızlı yükseliş sonrası olası kar realizasyonlarına karşı stop-loss seviyesine dikkat edilmelidir."
+        }
+      ]
     }
   ]
 }
