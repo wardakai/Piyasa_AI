@@ -1,69 +1,64 @@
 {
-  "guncellenme_utc": "2026-12-30 21:28 UTC",
-  "kaynak_guncellenme": "2026-12-30 20:35 UTC",
+  "guncellenme_utc": "2026-12-31 00:31 UTC",
+  "kaynak_guncellenme": "2026-12-31 00:00 UTC",
   "model": "gemini-3.5-flash-lite",
-  "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
+  "genel_ozet": "Teknik analiz sinyalleri incelendiğinde, piyasada hem yükseliş trendini sürdüren güçlü alım fırsatları hem de hareketli ortalama kesişimleriyle baskı altında kalan varlıklar bir arada bulunmaktadır. İşlem hacimleri ve momentum göstergeleri, varlık bazında ayrışmaların yaşandığına ve risk yönetimi ile stop-loss seviyelerine sadık kalınmasının önemine işaret etmektedir. Bu değerlendirmeler yatırım tavsiyesi niteliği taşımamakta olup yalnızca mevcut teknik verilerin özetidir.",
   "yorumlar": [
     {
-      "genel_ozet": "Teknik analiz sinyalleri, piyasalarda kısa vadeli trendlerin ve momentum göstergelerinin karışık bir seyir izlediğini göstermektedir. Alım sinyallerinde hacim desteği ve EMA kesişimleri öne çıkarken, satım sinyallerinde zayıf hacim ve negatif MACD eğilimleri dikkat çekmektedir.",
-      "yorumlar": [
-        {
-          "sembol": "MU",
-          "piyasa": "ABD",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (SAT)",
-          "yorum": "Güçlü Yönü: Düşüş trendini doğrulayan EMA ve MACD sat sinyalleri bulunuyor. Temel Riske: Düşük işlem hacmi nedeniyle trendin güvenirliği zayıf kalabilir."
-        },
-        {
-          "sembol": "AKSEN",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL)",
-          "yorum": "Güçlü Yönü: Ortalamaların üzerinde seyreden 1.14x hacim, yukarı yönlü hareketi destekliyor. Temel Riske: RSI değerinin 64.2 seviyesinde olması aşırı alım bölgesine yaklaşındığını gösteriyor."
-        },
-        {
-          "sembol": "PLTR",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL)",
-          "yorum": "Güçlü Yönü: Pozitif EMA kesişimi ve sağlıklı momentum korunuyor. Temel Riske: Oldukça düşük işlem hacmi (0.15x) hareketin kalıcılığını sorgulatıyor."
-        },
-        {
-          "sembol": "TRXUSDT",
-          "piyasa": "Kripto",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL)",
-          "yorum": "Güçlü Yönü: Trend göstergeleri kısa vadede alım yönlü sinyal üretiyor. Temel Riske: Zayıf hacim (0.5x) olası bir sahte kırılma riskini artırıyor."
-        },
-        {
-          "sembol": "QCOM",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (SAT)",
-          "yorum": "Güçlü Yönü: Negatif MACD ve aşağı yönlü EMA kesişimi momentum kaybını net yansıtıyor. Temel Riske: Çok düşük işlem hacmi, satıcıların henüz tam olarak kontrole sahip olmadığını gösterebilir."
-        },
-        {
-          "sembol": "GOOGL",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (SAT)",
-          "yorum": "Güçlü Yönü: 38.3 RSI seviyesi aşırı satıma yaklaşarak kısa vadeli momentumun zayıflığını doğruluyor. Temel Riske: İhmal edilebilir düzeydeki işlem hacmi nedeniyle düşüşün devamı teyit gerektirir."
-        },
-        {
-          "sembol": "ADAUSDT",
-          "piyasa": "Kripto",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (SAT)",
-          "yorum": "Güçlü Yönü: Hareketli ortalama kesişimleri kısa vadeli düşüşü destekliyor. Temel Riske: Hacmin görece orta düzeyde kalması ani tepki alımlarına karşı temkinli olunmasını gerektirir."
-        },
-        {
-          "sembol": "BUCIM",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL)",
-          "yorum": "Güçlü Yönü: 1.77x gibi yüksek bir hacim ve pozitif MACD, alım iştahını güçlü şekilde destekliyor. Temel Riske: Hızlı yükseliş sonrası olası kar realizasyonlarına karşı stop-loss seviyesine dikkat edilmelidir."
-        }
-      ]
+      "sembol": "PLTR",
+      "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "GÜÇLÜ AL",
+      "yorum": "Güçlü yönü EMA ortalamalarının pozitif dizilimi ve destekleyici hacim artışıdır; temel riski ise RSI seviyesinin aşırı alım bölgesine yaklaşmasıyla gelebilecek ani kar satışlarıdır."
+    },
+    {
+      "sembol": "SOLUSDT",
+      "piyasa": "Kripto",
+      "vade": "Kısa Vade",
+      "etiket": "GÜÇLÜ AL",
+      "yorum": "Güçlü yönü MACD ve hareketli ortalama kesişimlerinin yukarı yönlü momentumu desteklemesidir; temel riski ise işlem hacminin oldukça düşük kalması nedeniyle hareketin kalıcılığının zayıf olabilmesidir."
+    },
+    {
+      "sembol": "QCOM",
+      "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "GÜÇLÜ SAT",
+      "yorum": "Güçlü yönü yüksek satış hacmiyle birlikte düşüş trendinin teyit edilmesidir; temel riski ise aşırı satım bölgesine yaklaşan RSI nedeniyle kısa vadeli tepki alımlarının tetiklenme ihtimalidir."
+    },
+    {
+      "sembol": "MU",
+      "piyasa": "ABD",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (SAT)",
+      "yorum": "Güçlü yönü ana düşüş trendinin EMA göstergeleriyle net bir şekilde doğrulanmasıdır; temel riski ise geniş marjlı hedefler nedeniyle stop mesafesinin uzak ve maliyetli olmasıdır."
+    },
+    {
+      "sembol": "AKSEN",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü sağlıklı momentum ve ortalamaların pozitif eğilimidir; temel riski ise hacim desteğinin sınırlı kalması durumunda trendin ivme kaybetme riskidir."
+    },
+    {
+      "sembol": "NOW",
+      "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü ortalamaların üzerinde seyreden çok yüksek işlem hacmidir; temel riski ise yüksek hacimli hareketlerin ardından kısa vadede volatilite ve düzeltme ihtimalidir."
+    },
+    {
+      "sembol": "ACN",
+      "piyasa": "ABD",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü orta vadeli yükseliş trendi ve dengeli RSI momentumudur; temel riski ise işlem hacminin zayıf seyretmesi nedeniyle yukarı hareketin yavaş ilerlemesidir."
+    },
+    {
+      "sembol": "GOOGL",
+      "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (SAT)",
+      "yorum": "Güçlü yönü negatif MACD ve aşağı yönlü ortalama kesişiminin baskı kurmasıdır; temel riski ise düşük hacim nedeniyle kısa vadeli yataya sarma veya sahte kırılım olasılığıdır."
     }
   ]
 }
