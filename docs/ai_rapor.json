@@ -1,64 +1,69 @@
 {
-  "guncellenme_utc": "2026-12-31 06:48 UTC",
-  "kaynak_guncellenme": "2026-12-31 05:44 UTC",
+  "guncellenme_utc": "2026-12-31 09:41 UTC",
+  "kaynak_guncellenme": "2026-12-31 09:14 UTC",
   "model": "gemini-3.5-flash-lite",
-  "genel_ozet": "Analiz edilen varlıklar arasında teknik göstergeler bazında kısa vadede pozitif trendler ve momentum dikkat çekerken, bazı varlıklarda zayıflama ve satış baskısı görülmektedir. Piyasaların genelinde hareketlilik devam etmekle birlikte trend yönlü ayrışmalar mevcuttur. Bu bilgiler yatırım tavsiyesi niteliği taşımamakta olup yalnızca teknik göstergelerin özetidir.",
+  "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
   "yorumlar": [
     {
-      "sembol": "PLTR",
-      "piyasa": "ABD",
-      "vade": "Kısa Vade",
-      "etiket": "GÜÇLÜ AL (8/10)",
-      "yorum": "Güçlü yönü: EMA20'nin EMA50 üzerinde olması, MACD kesişimi ve sağlıklı RSI ile net yükseliş trendi. Temel riski: 209.28 seviyesindeki stop-loss sınırının ihlal edilmesi durumunda trendin zayıflama riski."
-    },
-    {
-      "sembol": "QCOM",
-      "piyasa": "ABD",
-      "vade": "Kısa Vade",
-      "etiket": "GÜÇLÜ SAT (8/10)",
-      "yorum": "Güçlü yönü: Yüksek satış hacmi ve negatif MACD ile teyit edilen düşüş momentumu. Temel riski: Fiyatın 162.06 stop seviyesini yukarı yönlü kırması durumunda satış baskısının azalabilmesi."
-    },
-    {
-      "sembol": "REDUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL) (7/10)",
-      "yorum": "Güçlü yönü: Pozitif MACD ve destekleyici RSI seviyesiyle orta vadeli yükseliş eğilimi. Temel riski: 0.0943 stop seviyesinin altına inilmesi durumunda trendin bozulma riski."
-    },
-    {
-      "sembol": "MU",
-      "piyasa": "ABD",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (SAT) (7/10)",
-      "yorum": "Güçlü yönü: EMA20 ve EMA50 aşağı kesişimi ile belirgin düşüş trendi. Temel riski: Düşük hacme rağmen 773.01 stop seviyesinin aşılması halinde kısa süreli tepki alımları gelebilmesi."
-    },
-    {
-      "sembol": "AKSEN",
-      "piyasa": "BIST",
-      "vade": "Kısa Vade",
-      "etiket": "İZLE (AL) (7/10)",
-      "yorum": "Güçlü yönü: Yükseliş trendi içindeki hareketli ortalama uyumu ve uygun momentum. Temel riski: 63.02 stop seviyesinin kırılmasıyla birlikte kısa vadeli kazançların geri verilmesi riski."
-    },
-    {
-      "sembol": "PEPEUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL) (7/10)",
-      "yorum": "Güçlü yönü: Ortalamaların yukarı yönlü kesişimi ve pozitif momentum. Temel riski: Düşük hacim nedeniyle hareketlerin teyitsiz kalabilmesi ve dalgalanma riski."
-    },
-    {
-      "sembol": "ACN",
-      "piyasa": "ABD",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (AL) (7/10)",
-      "yorum": "Güçlü yönü: EMA20'nin EMA50 üzerinde kalmaya devam etmesi ve MACD yukarı kesişimi. Temel riski: Düşük hacim ve 49.8 seviyesindeki nötr sayılabilecek RSI nedeniyle ivme kaybı riski."
-    },
-    {
-      "sembol": "NVDABUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (SAT) (7/10)",
-      "yorum": "Güçlü yönü: Negatif MACD ve aşağı yönlü ortalama kesişimi ile zayıf görünüm. Temel riski: Düşük hacim eşliğinde hareket ettiği için dar aralıkta sıkışma veya ani yön değişimi riski."
+      "genel_ozet": "Teknik analiz sinyalleri, piyasada hem yükseliş trendini sürdüren güçlü varlıkların hem de aşağı yönlü baskı altında olan enstrümanların bir arada olduğunu göstermektedir. Hacim verileri ve hareketli ortalama kesişimleri, kısa vadede yön arayışının devam ettiğine işaret etmektedir. Yatırım kararlarında stop-loss seviyelerine uyulması risk yönetimi açısından önem arz eder.",
+      "yorumlar": [
+        {
+          "sembol": "PLTR",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "GÜÇLÜ AL (8/10)",
+          "yorum": "Güçlü yönü EMA20'nin EMA50 üzerinde olması ve MACD ile RSI göstergelerinin pozitif momentum desteklemesidir; temel riski ise 209.28 USD stop seviyesinin kırılması durumunda hızlı bir geri çekilme ihtimalidir."
+        },
+        {
+          "sembol": "QCOM",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "GÜÇLÜ SAT (8/10)",
+          "yorum": "Güçlü yönü yüksek satış hacmi (2.3x) ve aşağı yönlü EMA kesişiminin güçlü bir baskı yaratmasıdır; temel riski ise 162.06 USD stop seviyesinin aşılması halinde kısa vadeli tepki alımlarının tetiklenebilecek olmasıdır."
+        },
+        {
+          "sembol": "ALARK",
+          "piyasa": "BIST",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL) (7/10)",
+          "yorum": "Güçlü yönü orta vadeli yükseliş trendi ve sağlıklı RSI seviyesidir; temel riski ise işlem hacminin düşük (0.62x) kalması nedeniyle hareketlerin zayıf kalabilmesi ve 103.54 TL stop seviyesinin test edilme riskidir."
+        },
+        {
+          "sembol": "MU",
+          "piyasa": "ABD",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (SAT) (7/10)",
+          "yorum": "Güçlü yönü EMA20 ve EMA50 arasındaki düşüş trendi teyididir; temel riski ise hedefe ulaşmadan önce yüksek stop mesafesinin (773.01 USD) yatırımcı için sermaye yönetimi zorluğu yaratabilecek olmasıdır."
+        },
+        {
+          "sembol": "PANW",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (AL) (7/10)",
+          "yorum": "Güçlü yönü yüksek hacim (7.31x) desteğiyle birlikte güçlü MACD ve RSI momentumudur; temel riski ise hacimdeki ani düşüşlerin fiyatı 513.11 USD stop seviyesine yaklaştırabilecek olmasıdır."
+        },
+        {
+          "sembol": "ACN",
+          "piyasa": "ABD",
+          "vade": "Orta Vade",
+          "etiket": "İZLE (AL) (7/10)",
+          "yorum": "Güçlü yönü orta vadeli trend yapısının yukarı yönlü korunması ve MACD kesişimidir; temel riski ise hacmin zayıf (0.41x) seyretmesi nedeniyle yükselişin ivme kaybedebilmesidir."
+        },
+        {
+          "sembol": "GOOGL",
+          "piyasa": "ABD",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (SAT) (7/10)",
+          "yorum": "Güçlü yönü negatif MACD ve aşağı yönlü hareketli ortalama kesişiminin satış baskısını artırmasıdır; temel riski ise düşük hacim koşullarında 284.38 USD stop seviyesinin aşılmasıyla trendin terse dönebilmesidir."
+        },
+        {
+          "sembol": "UUSDT",
+          "piyasa": "Kripto",
+          "vade": "Kısa Vade",
+          "etiket": "İZLE (SAT) (7/10)",
+          "yorum": "Güçlü yönü teknik göstergelerin zayıf seyrini sürdürmesidir; temel riski ise hacmin çok düşük (0.09x) olması nedeniyle ani likidite hareketlerinde fiyatın öngörülemeyen sapmalar gösterebilmesidir."
+        }
+      ]
     }
   ]
 }
