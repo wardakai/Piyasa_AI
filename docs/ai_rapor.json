@@ -1,69 +1,64 @@
 {
-  "guncellenme_utc": "2027-01-01 18:27 UTC",
-  "kaynak_guncellenme": "2027-01-01 17:58 UTC",
+  "guncellenme_utc": "2027-01-01 21:25 UTC",
+  "kaynak_guncellenme": "2027-01-01 21:10 UTC",
   "model": "gemini-3.5-flash-lite",
-  "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
+  "genel_ozet": "Teknik analiz sinyalleri incelendiğinde, hareketli ortalama kesişimleri ve hacim artışları piyasada hem yükseliş hem de düşüş yönlü net ayrışmalar olduğunu göstermektedir. Kısa vadeli AL sinyallerinde momentum korunurken, aşırı satım bölgesindeki varlıklar için dikkatli takip uyarısı yapılmaktadır. Bu analizler yatırım tavsiyesi niteliği taşımamakta olup, olası risklere karşı stop-loss seviyelerine uyulması önem arz eder.",
   "yorumlar": [
     {
-      "genel_ozet": "Teknik göstergeler piyasada kısa ve orta vadeli yön arayışının devam ettiğini göstermektedir. Hareketli ortalamalar ve hacim artışları bazı varlıklarda alım iştahını desteklerken, zayıf trend gösteren varlıklar için risk yönetimi kritik önem taşımaktadır.",
-      "yorumlar": [
-        {
-          "sembol": "ACN",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "GÜÇLÜ AL (8/10)",
-          "yorum": "Güçlü yönü: EMA20'nin EMA50 üzerinde olması ve MACD kesişimi ile desteklenen sağlıklı momentum. Temel riski: 231.28 USD seviyesindeki stop-loss seviyesinin kırılması durumunda trendin zayıflama ihtimali."
-        },
-        {
-          "sembol": "ECILC",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "GÜÇLÜ AL (8/10)",
-          "yorum": "Güçlü yönü: Yükseliş trendi ve artan hacim ile desteklenen dengeli RSI seviyesi. Temel riski: 44.85 TRY stop seviyesinin altında olası kısa vadeli düzeltmeler."
-        },
-        {
-          "sembol": "KONTR",
-          "piyasa": "BIST",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (SAT) (7/10)",
-          "yorum": "Güçlü yönü: Yüksek hacimli hareketlilik ile aşırı satım bölgesine yaklaşması. Temel riski: Düşüş trendinin devam etmesi ve 1.647 stop seviyesinin yukarı yönlü aşılması."
-        },
-        {
-          "sembol": "TUPRS",
-          "piyasa": "BIST",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Güçlü yönü: Hareketli ortalama kesişimi ve hacim desteğiyle pozitif MACD görünümü. Temel riski: 358.94 TRY stop seviyesinin ihlal edilmesiyle ivme kaybetmesi."
-        },
-        {
-          "sembol": "ALARK",
-          "piyasa": "BIST",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Güçlü yönü: Pozitif trend yapısı ve sağlıklı momentum göstergeleri. Temel riski: 104.97 TRY stop seviyesinin altına olası geri çekilmeler."
-        },
-        {
-          "sembol": "ASTOR",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Güçlü yönü: Yüksek hacim artışı ve güçlü yükseliş trendi. Temel riski: RSI seviyesinin yüksek olması nedeniyle olası kısa vadeli kâr satışları."
-        },
-        {
-          "sembol": "TLT",
-          "piyasa": "ABD",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (SAT) (7/10)",
-          "yorum": "Güçlü yönü: Aşırı satım bölgesindeki RSI ile tepki ihtimali barındırması. Temel riski: Negatif MACD ve aşağı yönlü trend baskısının sürmesi."
-        },
-        {
-          "sembol": "BUCIM",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Güçlü yönü: Güçlü hacim artışı ve yukarı yönlü trend teyidi. Temel riski: 1.436 TRY stop seviyesinin altına inilmesi durumunda trendin bozulma riski."
-        }
-      ]
+      "sembol": "ACN",
+      "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "GÜÇLÜ AL (8/10)",
+      "yorum": "Güçlü Yön: EMA uyumu ve sağlıklı RSI momentumu yükselişi destekliyor. Temel Risk: Stop seviyesinin kırılması durumunda kısa vadeli trend bozulabilir."
+    },
+    {
+      "sembol": "ECILC",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "GÜÇLÜ AL (8/10)",
+      "yorum": "Güçlü Yön: Artan hacim ve olumlu MACD kesişimi kısa vadeli alım iştahını artırıyor. Temel Risk: Sığ hareketlerde hızlı geri çekilme riski bulunuyor."
+    },
+    {
+      "sembol": "KONTR",
+      "piyasa": "BIST",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (SAT) (7/10)",
+      "yorum": "Güçlü Yön: Yüksek hacimli düşüş, satıcıların baskısını net biçimde gösteriyor. Temel Risk: RSI aşırı satımda olduğu için kısa süreli yukarı tepki alımları görülebilir."
+    },
+    {
+      "sembol": "TUPRS",
+      "piyasa": "BIST",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (AL) (7/10)",
+      "yorum": "Güçlü Yön: Ortalama yukarı kesişimi ve hacim artışı orta vade için potansiyel barındırıyor. Temel Risk: 66.3 RSI seviyesiyle aşırı alım bölgesine yaklaşmaktadır."
+    },
+    {
+      "sembol": "ALARK",
+      "piyasa": "BIST",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (AL) (7/10)",
+      "yorum": "Güçlü Yön: Pozitif trend devamlılığı ve dengeli momentum göstergeleri olumlu. Temel Risk: Genel piyasa dalgalanmalarından orta vadede çabuk etkilenebilir."
+    },
+    {
+      "sembol": "ASTOR",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL) (7/10)",
+      "yorum": "Güçlü Yön: Güçlü hacim desteği ve MACD yukarı kesişimi momentumu artırıyor. Temel Risk: RSI 68.5 ile aşırı alım sınırına dayanmış durumdadır."
+    },
+    {
+      "sembol": "TLT",
+      "piyasa": "ABD",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (SAT) (7/10)",
+      "yorum": "Güçlü Yön: Negatif MACD ve aşağı yönlü kesişim düşüş trendini teyit ediyor. Temel Risk: RSI'ın 29.4 ile aşırı satımda olması tepki alımı ihtimalini doğurur."
+    },
+    {
+      "sembol": "BUCIM",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL) (7/10)",
+      "yorum": "Güçlü Yön: Yüksek hacim ve güçlü trend göstergeleri kısa vadeyi destekliyor. Temel Risk: Hızlı fiyat hareketleri nedeniyle stop seviyesi hassasiyet gerektirir."
     }
   ]
 }
