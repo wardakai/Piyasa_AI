@@ -1,69 +1,64 @@
 {
-  "guncellenme_utc": "2026-12-31 12:38 UTC",
-  "kaynak_guncellenme": "2026-12-31 12:04 UTC",
+  "guncellenme_utc": "2027-01-01 00:33 UTC",
+  "kaynak_guncellenme": "2026-12-31 23:58 UTC",
   "model": "gemini-3.5-flash-lite",
-  "genel_ozet": "Öne çıkan sinyallerin yapay zeka değerlendirmesi aşağıdadır.",
+  "genel_ozet": "Analiz edilen varlıkların genelinde hareketli ortalama kesişimleri ve hacim artışları pozitif teknik görünümü desteklemektedir. Ancak bazı BIST hisselerinde RSI göstergesinin aşırı alım bölgelerine ulaşması, olası kısa vadeli düzeltme risklerine karşı dikkatli olunması gerektiğini göstermektedir.",
   "yorumlar": [
     {
-      "genel_ozet": "Teknik analiz sinyalleri, küresel ve yerel piyasalarda trend yönünde ayrışmalar olduğunu göstermektedir. Güçlü hacim destekli hareketler kısa vadeli fırsatlar sunarken, düşüş trendindeki varlıklar için temkinli izleme yaklaşımı korunmaktadır.",
-      "yorumlar": [
-        {
-          "sembol": "PLTR",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "GÜÇLÜ AL (8/10)",
-          "yorum": "Yükseliş trendi ve MACD kesişimi güçlü yönleriyken, kısa vadeli stop seviyesine yakınlık temel risktir."
-        },
-        {
-          "sembol": "QCOM",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "GÜÇLÜ SAT (8/10)",
-          "yorum": "Yüksek hacimli satış baskısı ve negatif MACD güçlü yönleriyken, aşırı satım bölgesine yaklaşmış olması tepki alımı riskini barındırır."
-        },
-        {
-          "sembol": "KONTR",
-          "piyasa": "BIST",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (SAT) (7/10)",
-          "yorum": "Düşüş trendi teyitli olup aşırı satım RSI seviyesi güçlü yönüdür; temel risk ise düşük likiditede sert dalgalanmalardır."
-        },
-        {
-          "sembol": "ALARK",
-          "piyasa": "BIST",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Ortalamaların üzerindeki seyir pozitifken, düşük hacimle ilerlemesi yükselişin ivme kaybı riski taşır."
-        },
-        {
-          "sembol": "MU",
-          "piyasa": "ABD",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (SAT) (7/10)",
-          "yorum": "Trendin aşağı yönlü olması ana baskıyı oluşturur; düşük işlem hacmi ise hareketlerin güvenilirliğini azaltmaktadır."
-        },
-        {
-          "sembol": "PANW",
-          "piyasa": "ABD",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Oldukça yüksek hacim ve sağlıklı momentum güçlü yönleridir; aşırı alım bölgesine yaklaşması olası kar satışı riskidir."
-        },
-        {
-          "sembol": "ACN",
-          "piyasa": "ABD",
-          "vade": "Orta Vade",
-          "etiket": "İZLE (AL) (7/10)",
-          "yorum": "Dengeli RSI ve yükseliş trendi olumludur; düşük hacim verisi trendin zayıf kalabileceğine işaret eder."
-        },
-        {
-          "sembol": "BRYAT",
-          "piyasa": "BIST",
-          "vade": "Kısa Vade",
-          "etiket": "İZLE (SAT) (7/10)",
-          "yorum": "Ortalama kesişimleri negatif yönü destekler; çok düşük hacim ise fiyat hareketlerinin yanıltıcı olabileceği riskini taşır."
-        }
-      ]
+      "sembol": "ACN",
+      "piyasa": "ABD",
+      "vade": "Kısa Vade",
+      "etiket": "GÜÇLÜ AL",
+      "yorum": "Güçlü yönü EMA ve MACD göstergelerinin pozitif trendi desteklemesi; temel riski ise RSI'ın aşırı alım sınırına yaklaşmasıdır."
+    },
+    {
+      "sembol": "ECILC",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "GÜÇLÜ AL",
+      "yorum": "Güçlü yönü dengeli momentum ve trend uyumu; temel riski dar marjlı stop-loss seviyesine yakınlıktır."
+    },
+    {
+      "sembol": "ASTOR",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü yüksek hacim desteği ve trend devamlılığı; temel riski yüksek RSI seviyesidir."
+    },
+    {
+      "sembol": "TLT",
+      "piyasa": "ABD",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (SAT)",
+      "yorum": "Güçlü yönü aşırı satım bölgesindeki RSI ile olası tepki ihtimali; temel riski aşağı yönlü trend baskısıdır."
+    },
+    {
+      "sembol": "BUCIM",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü belirgin hacim artışı ve MACD kesişimi; temel riski düşük fiyat biriminde volatilite riskidir."
+    },
+    {
+      "sembol": "ISCTR",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü yüksek hacim ve güçlü trend; temel riski RSI'ın aşırı alım bölgesinde (70.5) olmasıdır."
+    },
+    {
+      "sembol": "SISE",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü güçlü hacim ve ortalamaların pozitif dizilimi; temel riski aşırı alım kaynaklı kar satışı olasılığıdır."
+    },
+    {
+      "sembol": "SAHOL",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü dikkat çekici hacim artışı (4x); temel riski yüksek RSI ve kısa vadeli yorgunluk ihtimalidir."
     }
   ]
 }
