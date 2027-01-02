@@ -1,64 +1,64 @@
 {
-  "guncellenme_utc": "2027-01-02 00:29 UTC",
-  "kaynak_guncellenme": "2027-01-01 23:33 UTC",
+  "guncellenme_utc": "2027-01-02 03:34 UTC",
+  "kaynak_guncellenme": "2027-01-02 02:38 UTC",
   "model": "gemini-3.5-flash-lite",
-  "genel_ozet": "Analiz edilen varlıklar arasında teknik göstergeler genel olarak zayıf ve düşüş eğilimli sinyallere işaret etmektedir. Kripto paralar baskı altında kalmaya devam ederken, bazı hisse senetlerinde sınırlı kısa vadeli alım fırsatları gözlenmektedir.",
+  "genel_ozet": "Analiz edilen varlıklarda teknik göstergeler genel olarak kısa ve orta vadeli trend dinamiklerine işaret etmektedir. Güçlü al sinyalleri hacim ve momentum destekli yükseliş trendlerini vurgularken, izle sinyalleri temkinli olunması gereken kritik destek ve direnç seviyelerine dikkat çekmektedir.",
   "yorumlar": [
-    {
-      "sembol": "LINKUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "GÜÇLÜ SAT",
-      "yorum": "Güçlü yönü yüksek hacimli satış baskısı ve trend uyumu; temel riski aşırı satım bölgesine yaklaşan fiyatın tepki alımı üretme ihtimalidir."
-    },
-    {
-      "sembol": "ADAUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "GÜÇLÜ SAT",
-      "yorum": "Güçlü yönü hareketli ortalama kesişimlerinin düşüşü teyit etmesi; temel riski hacmin görece düşük kalması nedeniyle volatil hareketlerin görülebilmesidir."
-    },
     {
       "sembol": "ACN",
       "piyasa": "ABD",
       "vade": "Kısa Vade",
       "etiket": "GÜÇLÜ AL",
-      "yorum": "Güçlü yönü sağlıklı RSI momentumu ve hacimli yükseliş trendi; temel riski direnç seviyelerine yaklaşırken yaşanabilecek kâr satışlarıdır."
+      "yorum": "Güçlü yönü: EMA20'nin EMA50 üzerinde olması ve MACD kesişimi ile desteklenen sağlıklı momentum. Temel riski: 231.28 USD seviyesindeki stop-loss sınırının altında yaşanabilecek olası trend kaybı."
     },
     {
       "sembol": "ECILC",
       "piyasa": "BIST",
       "vade": "Kısa Vade",
       "etiket": "GÜÇLÜ AL",
-      "yorum": "Güçlü yönü dengeli RSI ve pozitif trend görünümü; temel riski kısa vadede dar aralıkta kalarak trend gücünü yitirme ihtimalidir."
+      "yorum": "Güçlü yönü: Hacim artışı eşliğinde pozitif hareketli ortalama dizilimi ve dengeli RSI momentumu. Temel riski: 44.85 TRY stop seviyesine yakınlık nedeniyle ani dalgalanmalara duyarlılık."
     },
     {
       "sembol": "KONTR",
       "piyasa": "BIST",
       "vade": "Orta Vade",
       "etiket": "İZLE (SAT)",
-      "yorum": "Güçlü yönü yüksek hacimli düşüş ve aşırı satım seviyesi; temel riski RSI'ın dip seviyelerden sert bir tepki yükselişi başlatma riskidir."
-    },
-    {
-      "sembol": "DOGEUSDT",
-      "piyasa": "Kripto",
-      "vade": "Orta Vade",
-      "etiket": "İZLE (SAT)",
-      "yorum": "Güçlü yönü belirgin trend zayıflığı ve aşırı satım (RSI 29.1); temel riski aşırı satımdan kaynaklı ani short Squeeze (kısa kapama) potansiyelidir."
+      "yorum": "Güçlü yönü: Yüksek hacimli düşüş momentumu ile aşırı satım bölgesine yaklaşmış olması. Temel riski: Düşüş trendinin derinleşme potansiyeli ve yukarı yönlü tepkilerin sınırlı kalma riski."
     },
     {
       "sembol": "TUPRS",
       "piyasa": "BIST",
       "vade": "Orta Vade",
       "etiket": "İZLE (AL)",
-      "yorum": "Güçlü yönü artan hacim ve pozitif MACD görünümü; temel riski RSI'ın yüksek seviyelerde olması nedeniyle düzeltme riskidir."
+      "yorum": "Güçlü yönü: Hareketli ortalama yukarı kesişimi ve hacim desteğiyle olumlu görünüm. Temel riski: 358.94 TRY stop seviyesinin kırılması durumunda trendin zayıflaması."
     },
     {
-      "sembol": "SUIUSDT",
-      "piyasa": "Kripto",
+      "sembol": "ALARK",
+      "piyasa": "BIST",
+      "vade": "Orta Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü: Pozitif trend yapısı ve sağlıklı RSI seviyesi ile sürdürülebilir momentum. Temel riski: 104.97 TRY stop seviyesinin altındaki fiyat hareketlerinde trendin bozulma riski."
+    },
+    {
+      "sembol": "ASTOR",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü: Güçlü hacim artışı ve ortalamaların pozitif dizilimi. Temel riski: 68.5 RSI değeri ile aşırı alım bölgesine yaklaşmış olması nedeniyle olası kısa vadeli kâr satışları."
+    },
+    {
+      "sembol": "TLT",
+      "piyasa": "ABD",
       "vade": "Orta Vade",
       "etiket": "İZLE (SAT)",
-      "yorum": "Güçlü yönü orta vadeli düşüş trendinin devam etmesi; temel riski hacmin zayıf seyretmesi sebebiyle sinyallerin güvenilirliğinin düşük olmasıdır."
+      "yorum": "Güçlü yönü: Negatif MACD ve aşırı satım bölgesindeki RSI ile düşüş eğiliminin netliği. Temel riski: Aşırı satım seviyelerinden gelebilecek sert tepki alımları."
+    },
+    {
+      "sembol": "BUCIM",
+      "piyasa": "BIST",
+      "vade": "Kısa Vade",
+      "etiket": "İZLE (AL)",
+      "yorum": "Güçlü yönü: Yüksek hacimle desteklenen yukarı yönlü trend ve MACD ivmesi. Temel riski: 1.436 TRY olan stop seviyesinin ihlal edilmesi durumunda ivme kaybı."
     }
   ]
 }
